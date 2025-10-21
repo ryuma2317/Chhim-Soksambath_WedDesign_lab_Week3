@@ -1,0 +1,30 @@
+body {
+  background: grey;
+  font-family: sans-serif;
+}
+
+.container {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 30px 100px 0 100px; 
+}
+
+.btn {
+  border-radius: 20px;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.btn_gray {
+  background-color: gray;
+}
+
+.btn_green {
+  background-color: greenyellow;
+}
+
+.btn_burlywood {
+  background-color: burlywood;
+}
+
